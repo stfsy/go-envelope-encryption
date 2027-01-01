@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.2](https://github.com/stfsy/go-envelope-encryption/compare/v1.0.1...v1.0.2) (2027-01-01)
+
+
+### Miscellaneous Chores
+
+* **deps:** Bump golangci/golangci-lint-action ([4030717](https://github.com/stfsy/go-envelope-encryption/commit/40307177cbe9059476e6274d2c9d8e16f8977e8a))
+* **deps:** Bump golangci/golangci-lint-action from 9 to 10 in the all-actions group ([fb61dec](https://github.com/stfsy/go-envelope-encryption/commit/fb61dec25f889c21ddfad5e2f392924a5536655e))
+* **deps:** Bump the all-modules group with 3 updates ([f149ca1](https://github.com/stfsy/go-envelope-encryption/commit/f149ca10e42c7466cd3d6586bc353f39cd462a70))
+* **deps:** Bump the all-modules group with 3 updates ([1a861f2](https://github.com/stfsy/go-envelope-encryption/commit/1a861f2cee9f3cdae45e3dd71be13f3822ca8449))
+
 ## [1.0.1](https://github.com/stfsy/go-envelope-encryption/compare/v1.0.0...v1.0.1) (2026-12-24)
 
 
